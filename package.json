@@ -1,0 +1,21 @@
+{
+  "name": "Poptin-Node",
+  "version": "1.0.0",
+  "description": "An implementation of a website builder using Node and TYpescript",
+  "main": "app.ts",
+  "repository": "git@github.com:chinemelu/poptin-clone-node.git",
+  "author": "Chinemelu Nwosu <chinemelunwosu@gmail.com>",
+  "license": "MIT",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/app.ts",
+    "dev": "tsx watch src/app.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "dotenv": "^17.4.2",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  }
+}
